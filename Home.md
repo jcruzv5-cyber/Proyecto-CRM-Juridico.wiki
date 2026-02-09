@@ -1,10 +1,10 @@
-### Proyecto de referencia Al_Bum_ES 
+### proyecto
 ---
 
 | Integrantes| Correo | Rol |
 |------|-----|----|
-| Lorenzo Antonio Salas | lasalas@ucentral.edu.co | Desarrollador |
-| Elsa Patero | elsapatero@ucentral.edu.co | Desarrollador |
+| Juan Diego Cruz Vega | jcruzv5@ucentral.edu.co | Desarrollador |
+| compañero | compañero@ucentral.edu.co | Desarrollador |
 | Vinni |vinni9@gmail.com | Asesor |
 
 
