@@ -1,5 +1,0 @@
-Este proyecto consiste en el desarrollo de una aplicación web tipo CRM orientada a la gestión administrativa de un consultorio jurídico. El sistema permitirá organizar y administrar de manera estructurada la información relacionada con clientes, casos legales y fechas procesales, facilitando el control y seguimiento de cada proceso jurídico.
-
-La aplicación incluirá funcionalidades esenciales como el registro y actualización de clientes, la creación y gestión de casos, el control de estados (activo, cerrado, en espera) y el registro de fechas de vencimiento asociadas a cada proceso. Se dará especial prioridad al módulo de gestión de términos legales, permitiendo visualizar vencimientos próximos y calcular automáticamente los días restantes para cada caso.
-
-El desarrollo del proyecto se llevará a cabo utilizando la metodología ágil Scrum, organizando el trabajo en sprints, definiendo historias de usuario y gestionando un product backlog. Esto permitirá una planificación iterativa, entregas incrementales y una mejora continua durante el semestre académico.
