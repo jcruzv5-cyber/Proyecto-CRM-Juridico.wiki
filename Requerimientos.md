@@ -5,7 +5,7 @@ espacio donde iran los requerimientos del proyecto
 ***
 |Ingeniero de RQ| Usuario Funcional | Revisado | Fecha |
 |-|-|-|-|
-|Elsa Patero|Eldoc Thor|SI|08/26/2026|
+|Juan Diego Cruz|Julian|SI|08/26/2026|
 
 
 
