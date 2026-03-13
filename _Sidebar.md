@@ -6,6 +6,3 @@
 * [Historias Usuario](historias_usuario)
 
 ***
-#### DISEÑO ####
-* [Prototipo](Prototipo)
-***
