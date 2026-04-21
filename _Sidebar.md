@@ -1,6 +1,6 @@
 #### GENERALIDADES ####
 * [Descripción](Descripción)
-* [Modelo Conceptual](Modelo Conceptual)
+* [Modelo Conceptual](Modelo_Conceptual)
 ***
 #### ANALISIS ####
 * [Requerimientos](Requerimientos)
